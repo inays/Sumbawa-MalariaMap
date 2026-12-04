@@ -1,0 +1,133 @@
+{
+  "source": "data_20261204090505-persentase-kasus-malaria-mendapat-pengobatan-standar-di-nusa-tenggara-barat.xlsx",
+  "years": [
+    {
+      "year": 2025,
+      "province": { "positive_cases": 149, "treated_cases": 146, "standard_treatment_percentage": 98 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 40, "treated_cases": 38, "standard_treatment_percentage": 95 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 25, "treated_cases": 25, "standard_treatment_percentage": 100 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 3, "treated_cases": 3, "standard_treatment_percentage": 100 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 20, "treated_cases": 20, "standard_treatment_percentage": 100 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 12, "treated_cases": 12, "standard_treatment_percentage": 100 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 28, "treated_cases": 27, "standard_treatment_percentage": 96.4 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 3, "treated_cases": 3, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 6, "treated_cases": 6, "standard_treatment_percentage": 100 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 9, "treated_cases": 9, "standard_treatment_percentage": 100 },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 3, "treated_cases": 3, "standard_treatment_percentage": 100 }
+      ]
+    },
+    {
+      "year": 2024,
+      "province": { "positive_cases": 250, "treated_cases": 213, "standard_treatment_percentage": 85.2 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 120, "treated_cases": 111, "standard_treatment_percentage": 92.5 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 25, "treated_cases": 20, "standard_treatment_percentage": 80 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 3, "treated_cases": 2, "standard_treatment_percentage": 66.67 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 39, "treated_cases": 37, "standard_treatment_percentage": 94.87 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 8, "treated_cases": 8, "standard_treatment_percentage": 100 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 21, "treated_cases": 10, "standard_treatment_percentage": 47.62 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 3, "treated_cases": 3, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 3, "treated_cases": 3, "standard_treatment_percentage": 100 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 15, "treated_cases": 6, "standard_treatment_percentage": 40 },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 13, "treated_cases": 13, "standard_treatment_percentage": 100 }
+      ]
+    },
+    {
+      "year": 2023,
+      "province": { "positive_cases": 337, "treated_cases": 329, "standard_treatment_percentage": 97.63 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 114, "treated_cases": 110, "standard_treatment_percentage": 96.49 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 12, "treated_cases": 12, "standard_treatment_percentage": 100 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 16, "treated_cases": 15, "standard_treatment_percentage": 93.75 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 87, "treated_cases": 85, "standard_treatment_percentage": 97.7 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 9, "treated_cases": 9, "standard_treatment_percentage": 100 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 10, "treated_cases": 10, "standard_treatment_percentage": 100 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 49, "treated_cases": 49, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 34, "treated_cases": 33, "standard_treatment_percentage": 97.06 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 2, "treated_cases": 2, "standard_treatment_percentage": 100 },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 4, "treated_cases": 4, "standard_treatment_percentage": 100 }
+      ]
+    },
+    {
+      "year": 2022,
+      "province": { "positive_cases": 497, "treated_cases": 484, "standard_treatment_percentage": 97.38 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 75, "treated_cases": 75, "standard_treatment_percentage": 100 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 11, "treated_cases": 10, "standard_treatment_percentage": 90.91 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 5, "treated_cases": 5, "standard_treatment_percentage": 100 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 137, "treated_cases": 127, "standard_treatment_percentage": 92.7 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 7, "treated_cases": 7, "standard_treatment_percentage": 100 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 19, "treated_cases": 19, "standard_treatment_percentage": 100 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 152, "treated_cases": 152, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 91, "treated_cases": 89, "standard_treatment_percentage": 97.8 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 0, "treated_cases": 0, "standard_treatment_percentage": null },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 0, "treated_cases": 0, "standard_treatment_percentage": null }
+      ]
+    },
+    {
+      "year": 2021,
+      "province": { "positive_cases": 364, "treated_cases": 356, "standard_treatment_percentage": 97.8 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 104, "treated_cases": 104, "standard_treatment_percentage": 100 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 0, "treated_cases": 0, "standard_treatment_percentage": null },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 2, "treated_cases": 2, "standard_treatment_percentage": 100 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 57, "treated_cases": 53, "standard_treatment_percentage": 92.98 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 12, "treated_cases": 10, "standard_treatment_percentage": 83.33 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 7, "treated_cases": 7, "standard_treatment_percentage": 100 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 157, "treated_cases": 157, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 22, "treated_cases": 22, "standard_treatment_percentage": 100 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 1, "treated_cases": 0, "standard_treatment_percentage": null },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 2, "treated_cases": 1, "standard_treatment_percentage": 50 }
+      ]
+    },
+    {
+      "year": 2020,
+      "province": { "positive_cases": 248, "treated_cases": 234, "standard_treatment_percentage": 94.35 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 76, "treated_cases": 76, "standard_treatment_percentage": 100 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 5, "treated_cases": 5, "standard_treatment_percentage": 100 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 16, "treated_cases": 16, "standard_treatment_percentage": 100 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 68, "treated_cases": 59, "standard_treatment_percentage": 86.76 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 2, "treated_cases": 1, "standard_treatment_percentage": 50 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 9, "treated_cases": 6, "standard_treatment_percentage": 66.67 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 51, "treated_cases": 51, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 20, "treated_cases": 20, "standard_treatment_percentage": 100 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 1, "treated_cases": 0, "standard_treatment_percentage": null },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 0, "treated_cases": 0, "standard_treatment_percentage": null }
+      ]
+    },
+    {
+      "year": 2019,
+      "province": { "positive_cases": 954, "treated_cases": 886, "standard_treatment_percentage": 92.87 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 422, "treated_cases": 380, "standard_treatment_percentage": 90.05 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 16, "treated_cases": 16, "standard_treatment_percentage": 100 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 21, "treated_cases": 21, "standard_treatment_percentage": 100 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 301, "treated_cases": 275, "standard_treatment_percentage": 91.36 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 22, "treated_cases": 22, "standard_treatment_percentage": 100 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 15, "treated_cases": 15, "standard_treatment_percentage": 100 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 82, "treated_cases": 82, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 71, "treated_cases": 71, "standard_treatment_percentage": 100 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 2, "treated_cases": 2, "standard_treatment_percentage": 100 },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 2, "treated_cases": 2, "standard_treatment_percentage": 100 }
+      ]
+    },
+    {
+      "year": 2018,
+      "province": { "positive_cases": 1613, "treated_cases": 1613, "standard_treatment_percentage": 100 },
+      "regions": [
+        { "code": "52.01", "name": "Lombok Barat", "positive_cases": 1015, "treated_cases": 1015, "standard_treatment_percentage": 100 },
+        { "code": "52.02", "name": "Lombok Tengah", "positive_cases": 4, "treated_cases": 4, "standard_treatment_percentage": 100 },
+        { "code": "52.03", "name": "Lombok Timur", "positive_cases": 38, "treated_cases": 38, "standard_treatment_percentage": 100 },
+        { "code": "52.04", "name": "Sumbawa", "positive_cases": 258, "treated_cases": 258, "standard_treatment_percentage": 100 },
+        { "code": "52.05", "name": "Dompu", "positive_cases": 62, "treated_cases": 62, "standard_treatment_percentage": 100 },
+        { "code": "52.06", "name": "Bima", "positive_cases": 36, "treated_cases": 36, "standard_treatment_percentage": 100 },
+        { "code": "52.07", "name": "Sumbawa Barat", "positive_cases": 99, "treated_cases": 99, "standard_treatment_percentage": 100 },
+        { "code": "52.08", "name": "Lombok Utara", "positive_cases": 101, "treated_cases": 101, "standard_treatment_percentage": 100 },
+        { "code": "52.71", "name": "Kota Mataram", "positive_cases": 0, "treated_cases": 0, "standard_treatment_percentage": null },
+        { "code": "52.72", "name": "Kota Bima", "positive_cases": 0, "treated_cases": 0, "standard_treatment_percentage": null }
+      ]
+    }
+  ]
+}
